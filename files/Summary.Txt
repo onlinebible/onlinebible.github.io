@@ -53,6 +53,7 @@
 "Russian", "Book", "Sattar_Budem_lyubit_Ego", "Саттар, Марат", "Будем любить Его", "2024/05/31"
 "Russian", "Book", "Schweizer_Dva_raza_po_sem_voprosov", "Швайцер, Артур", "Два раза по семь вопросов", "2026/05/10"
 "Russian", "Book", "Stenli_Sekrety_effektivnoj_molitvy", "Стенли, Чарльз", "Секреты эффективной молитвы", "2025/04/06"
+"Russian", "Book", "Svetlov_Metodika_obshheniya_so_Svidetelyami_Iegovy", "Светлов, Г.", "Методика общения со «Свидетелями Иеговы»", "2026/12/17"
 "Russian", "Book", "Tutor", "Власенко, М.В.", "Учебник по Библии Он-Лайн", "2026/06/18"
 "Russian", "Book", "Welch_Depressiya_Neotstupnaya_tma_Svet_steze_moej", "Уэлч, Эдвард Т.", "Депрессия. Неотступная тьма. Свет стезе моей", "2026/05/12"
 "Russian", "Book", "White_GC_ru", "Уайт, Елена", "Великая борьба", "2024/11/19"
